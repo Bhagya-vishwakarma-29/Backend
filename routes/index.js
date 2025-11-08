@@ -1,0 +1,10 @@
+const Router = require('express').Router();
+const productsRoute = require('./products.route');
+const cartRoute = require('./cart.route');
+const checkoutRoute = require('./checkout.route');
+const userRoute = require('./user.route');
+Router.use('/products', productsRoute);
+Router.use('/cart',cartRoute);
+Router.use('/checkout',checkoutRoute);
+Router.use('/user',userRoute);
+module.exports = Router;
